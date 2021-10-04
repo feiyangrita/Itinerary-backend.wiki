@@ -1,6 +1,8 @@
 Welcome to the Itinerary wiki!
 
 # Features
+API: http://localhost:8080/swagger-ui.html#/
+/itinerary/weather
 # Problems
 # TODO
 ## 1.Use logical deletion
