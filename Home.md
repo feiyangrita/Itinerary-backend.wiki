@@ -25,7 +25,7 @@ You can find API after starting springboot at: http://localhost:8080/swagger-ui.
 > api.openweathermap.org/data/2.5/forecast?q=
 
 After investigating, I find this API returns all cities with same name:
-> https://openweathermap.org/data/2.5/find
+> openweathermap.org/data/2.5/find
 
 So I should use this API first to list all cities with different country codes and then use city+countryCode as input parameters in the previous API to list all weather information. But due to a tight schedule, I didn't do this.
 
