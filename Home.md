@@ -2,10 +2,10 @@ Welcome to the Itinerary wiki!
 
 # Feature - API
 You can find API after starting springboot at: http://localhost:8080/swagger-ui.html#/
-> GET /itinerary/weather?city={cityName}&date={tripDate}
-> POST /itinerary/plan/add
-> GET /itinerary/plan/list
-> GET /itinerary/plan/list/{planId}
+* > GET /itinerary/weather?city={cityName}&date={tripDate}
+* > POST /itinerary/plan/add
+* > GET /itinerary/plan/list
+* > GET /itinerary/plan/list/{planId}
     
 # Problems
 * Solve CORS problems.
